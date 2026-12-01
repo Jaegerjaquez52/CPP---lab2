@@ -10,8 +10,6 @@
 
 ![02_screen.png](screenshots/02_screen.png)
 
-### 3–9. Екрани застосунку на емуляторі
-
 | 3. Екран "Меню" | 4. Деталі товару | 5. Меню після додавання товару |
 | :---: | :---: | :---: |
 | <img src="screenshots/03_menu.png" alt="03_menu.png" width="240"> | <img src="screenshots/04_details.png" alt="04_details.png" width="240"> | <img src="screenshots/05_menu_add.png" alt="05_menu_add.png" width="240"> |
